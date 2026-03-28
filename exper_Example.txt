@@ -1,0 +1,11 @@
+notes
+.col(1/3)- seperate the page in 3 parts
+.col-8 - if you want like a specific type of length you want 
+widgets - (class= list-group) - 
+
+https://getbootstrap.com/docs/5.3/getting-started/introduction/
+the website of all the things you wanna know 
+https://icons.getbootstrap.com/
+- includeS all the icons 
+https://getbootstrap.com/
+the main website 
