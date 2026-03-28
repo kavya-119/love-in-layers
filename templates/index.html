@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love in Layers | For Sweet Moments That Matter</title>
+  
+  <link rel="stylesheet" href="static\style.css">
+</head>
+<body>
+
+  <aside id="sidebar" class="sidebar">
+    <button class="close-btn" onclick="toggleSidebar()">×</button>
+    <nav>
+      <a href="#">Bakery</a>
+      <a href="#">Flowers</a>
+      <a href="#">Personalized Gifts & Add-Ons</a>
+      <a href="#">Merchandise</a>
+    </nav>
+  </aside>
+
+  <header class="navbar">
+    <div class="left-nav">
+      <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+    </div>
+
+    <div class="logo-area">
+      <div class="logo-placeholder">
+        <img src="static\logo_loveinlayers.png" alt="Logo">
+      </div>
+      <div class="brand-text">
+        <h1>Love in Layers</h1>
+        <p>For sweet moments that matter</p>
+      </div>
+    </div>
+
+    <div class="right-nav">
+      <a href="#" class="nav-link">Bakery</a>
+      <a href="#" class="nav-link">Boutique</a>
+      <a href="{{ url_for('login') }}" class="login-btn">User Login</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Crafted with Love,<br>Layered with Meaning</h2>
+      <p>
+        From indulgent baked goods to floral creations and personalized gifts,
+        every layer tells a story.
+      </p>
+      <button class="cta-btn">Explore Collection</button>
+    </div>
+
+    <div class="hero-image">
+      <div class="marquee-wrapper">
+        <div class="marquee-group">
+          <img src="static\cake1.png" alt="Bakery 1">
+          <img src="static\flower1.png" alt="Floral 1">
+          <img src="static\cake2.png" alt="Bakery 2">
+          <img src="static\crossiant1.png" alt="Pastry 1">
+        </div>
+        <div class="marquee-group">
+          <img src="static\cake1.png" alt="Bakery 1">
+          <img src="static\flower1.png" alt="Floral 1">
+          <img src="static\cake2.png" alt="Bakery 2">
+          <img src="static\crossiant1.png" alt="Pastry 1">
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+<div>
+  
+  <div class="shop-image">
+  <img src="static\shop1.png">
+  </div>
+
+ <div>
+ </div>
+  </div> 
+
+
+
+
+</div>
+  <section class="categories">
+    <div class="category-card bakery">
+      <div class="image-placeholder">
+        <img src="static\cake2.png">
+      </div>
+      <h3>Bakery</h3>
+      <p>Freshly baked treats for every occasion</p>
+    </div>
+
+    <div class="category-card flowers">
+      <div class="image-placeholder"><img src="static\flower1.png"></div>
+      <h3>Flowers</h3>
+      <p>Elegant floral arrangements with heart</p>
+    </div>
+
+    <div class="category-card gifts">
+      <div class="image-placeholder"><img src="static\gift1.png"></div>
+      <h3>Personalized Gifts</h3>
+      <p>Thoughtful details that last forever</p>
+    </div>
+
+    <div class="category-card merch">
+      <div class="image-placeholder"><img src="static\merch1.png"></div>
+      <h3>Merchandise</h3>
+      <p>Curated items inspired by love & beauty</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Love in Layers — Made for moments that matter</p>
+  </footer>
+
+  <script src="static\script.js"></script>
+</body>
+</html>

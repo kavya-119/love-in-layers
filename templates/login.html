@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Love in Layers</title>
+  <link rel="stylesheet" href="static\style.css">
+</head>
+<body class="login-page-body">
+
+  <div class="login-card">
+    <div class="login-header">
+      <img src="static\logo_loveinlayers.png" alt="Logo" class="login-logo">
+      <h2>Welcome Back</h2>
+      <p>Log in to your Love in Layers account</p>
+    </div>
+
+    <form id="loginForm" class="login-form" action="{{ url_for('login') }}" method="POST"> 
+  <div class="input-group">
+    <label for="userEmail">Email Address</label>
+    <input type="email" id="userEmail" name="userEmail" placeholder="sweet@moments.com" required>
+    <span id="emailError" class="error-msg"></span>
+  </div>
+
+  <div class="input-group">
+    <label for="userPassword">Password</label>
+    <div class="password-wrapper">
+      <input type="password" id="userPassword" name="userPassword" placeholder="••••••••" required>
+      <button type="button" id="showPass" class="toggle-btn">👁️</button>
+    </div>
+  </div>
+
+  <button type="submit" class="submit-btn">Sign In</button>
+  
+  
+  <div class="form-footer">
+    <p class="switch-form">New here? <a href="{{ url_for('signup') }}">Create an account</a></p>
+    <a href="{{ url_for('index') }}" class="back-home">← Back to Home</a>
+  </div>
+</form>
+  </div>
+
+  <script src="static\script.js"></script>
+</body>
+</html>

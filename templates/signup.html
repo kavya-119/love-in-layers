@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join the Family | Love in Layers</title>
+  <link rel="stylesheet" href="static\style.css">
+</head>
+<body class="login-page-body">
+
+  <div class="login-card">
+    <div class="login-header">
+      <img src="static\logo_loveinlayers.png" alt="Logo" class="login-logo">
+      <h2>Create Account</h2>
+      <p>Start your journey of sweet moments</p>
+    </div>
+
+    <form id="signupForm" class="login-form" novalidate>
+      
+      <div class="input-group">
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" placeholder="John Doe" required>
+        <span id="nameError" class="error-msg"></span>
+      </div>
+
+      <div class="input-group">
+        <label for="userEmail">Email Address</label>
+        <input type="email" id="userEmail" placeholder="sweet@moments.com" required>
+        <span id="emailError" class="error-msg"></span>
+      </div>
+
+      <div class="input-group">
+        <label for="userPassword">Password</label>
+        <div class="password-wrapper">
+          <input type="password" id="userPassword" placeholder="Minimum 8 characters" required>
+          <button type="button" id="showPass" class="toggle-btn" aria-label="Toggle password visibility">👁️</button>
+        </div>
+        <span id="passError" class="error-msg"></span>
+      </div>
+
+      <div class="input-group">
+        <label for="confirmPassword">Confirm Password</label>
+        <div class="password-wrapper">
+          <input type="password" id="confirmPassword" placeholder="Re-enter password" required>
+        </div>
+        <span id="confirmPassError" class="error-msg"></span>
+      </div>
+
+      <button type="submit" class="submit-btn">Create Account</button>
+      
+      <div class="form-footer">
+        <p class="switch-form">Already have an account? <a href="{{ url_for('login') }}">Sign In</a></p>
+        <a href="{{ url_for('index') }}" class="back-home">← Back to Home</a>
+      </div>
+    </form>
+  </div>
+
+  <script src="static\script.js"></script>
+</body>
+</html>
